@@ -1,0 +1,40 @@
+/* 8. **ყველა თვისების გამოყენება:** შექმენი ვებგვერდი, რომელშიც `body`-ს ექნება უკანა ფონის ფოტო, რომელიც ეკრანის ცენტრში იქნება განლაგებული და სქროლვისას ფიქსირებული დარჩება. დაამატე სამი `div` სხვადასხვა ფოტოთი, ზომითა და პოზიციით. გამოიყენე `background-image`, `background-position`, `background-size`, `background-repeat` და `background-attachment` თვისებები. `body`-ში ელემენტები ვერტიკალურად და ჰორიზონტალურად ცენტრში განალაგე და მათ შორის თანაბარი დაშორება შექმენი. */
+body{
+      margin: 0;
+    padding: 0;
+    height: 100vh;
+    box-sizing: border-box;
+    background-image: url("monkey.jpg");
+    background-position: center;
+    background-attachment: fixed;
+    justify-content: center;
+    align-items: center;
+    justify-content: space;
+}
+#div1{
+    background-image: url(monke.jpg);
+    background-position: top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 200px;
+    height: 200px;
+}
+#div2{
+    background-image: url(monekyy.jpg);
+    background-position: bottom;
+    background-size: contain;
+    background-repeat: repeat-x;
+    background-attachment: fixed;
+    width: 300px;
+    height: 300px;
+}
+#div3{
+    background-image: url(images.jpg);
+    background-position: bottom left;
+    background-size: cover;
+    background-repeat: repeat-y;
+    background-attachment: fixed;
+    width: 400px;
+    height: 340px;
+}

@@ -1,0 +1,13 @@
+/* 6. **ვერტიკალური გამეორება:** შექმენი `300px × 400px` ზომის `div`, რომელშიც ფოტო მხოლოდ ვერტიკალურად განმეორდება. ჰორიზონტალურად ფოტო არ უნდა მეორდებოდეს. */
+body{
+      margin: 0;
+    padding: 0;
+    height: 100vh;
+    box-sizing: border-box;
+}
+#div{
+    width: 300px;
+    height: 400px;
+    background-image: url("monkey.jpg");
+    background-repeat: repeat-y;
+}

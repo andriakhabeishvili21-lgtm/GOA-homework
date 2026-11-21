@@ -1,0 +1,30 @@
+
+/* 2. დავალება — კვადრატის გაზრდა
+- შექმენი 250x250px წითელი კვადრატი.
+- შიგნით მოათავსე თეთრი ტექსტი: HELLO.
+- hover-ზე კვადრატი გაიზარდოს 1.5-ჯერ.
+- ტექსტი დატრიალდეს 45 გრადუსით.
+- გამოიყენე display: flex, justify-content და align-items, რომ ტექსტი ცენტრში იყოს. */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+#box{
+    width: 250px;
+    height: 250px;
+    background-color: red;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s;
+
+}
+#box:hover{
+    transform: scale(1.5);
+    h1{
+        transform: rotateX(45deg);
+    }
+}

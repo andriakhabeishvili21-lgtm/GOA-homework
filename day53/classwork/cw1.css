@@ -1,0 +1,25 @@
+/* 1. დავალება — ფერის შეცვლა და გადატრიალება
+- შექმენი 200x200px ლურჯი კვადრატი.
+- მაუსის მიტანისას (hover) კვადრატი გახდეს მწვანე.
+- იმოძრაოს 100px-ით მარჯვნივ.
+- დატრიალდეს 45 გრადუსით.
+- ცვლილება შესრულდეს 1 წამში (transition). */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+
+#box{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    transition: 1s;
+}
+#box:hover {
+    background-color: green;
+    transform: translateX(100px) rotate(45deg);
+
+    
+}

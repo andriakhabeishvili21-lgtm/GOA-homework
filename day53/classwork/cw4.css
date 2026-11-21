@@ -1,0 +1,26 @@
+/* 4. დავალება — დახრილი კვადრატი
+- შექმენი 200x200px ნარინჯისფერი კვადრატი.
+- hover-ზე გამოიყენე skew(20deg).
+- კვადრატი გადაადგილდეს 100px-ით მარჯვნივ და 50px-ით ზემოთ.
+- ფერი შეიცვალოს ყვითლად.
+- ყველა ცვლილება შესრულდეს 1 წამში. */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+#box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    transition: 1s;
+
+}
+#box:hover{
+    transform: skew(20deg) translate(100px,50px);
+    background-color: yellow;
+
+
+
+}

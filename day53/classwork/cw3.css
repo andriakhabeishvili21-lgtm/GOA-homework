@@ -1,0 +1,20 @@
+/* 3. დავალება — X და Y ღერძები
+- შექმენი 200x200px იისფერი კვადრატი.
+- hover-ზე გამოიყენე rotateX(180deg).
+- მაუსის მოცილებისას კვადრატი საწყის მდგომარეობას დაუბრუნდეს.
+- დაამატე transition: 1s.
+- შემდეგ შეცვალე rotateX rotateY-ით და დააკვირდი განსხვავებას. */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+}
+#box{
+    height: 200px;
+    width: 200px;
+    transition: 1s;
+}
+#box:hover{
+    transform: rotateX(180deg);
+}

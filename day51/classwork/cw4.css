@@ -1,0 +1,19 @@
+/* 4. **ფოტოს პოზიცია:** შექმენი სამი `div`, თითოეულში ერთი და იგივე ფოტო გამოიყენე. პირველში ფოტო განათავსე ზედა მარცხენა კუთხეში, მეორეში — ცენტრში, მესამეში კი — ქვედა მარჯვენა კუთხეში. */
+body{
+      margin: 0;
+    padding: 0;
+    height: 100vh;
+    box-sizing: border-box;
+}
+div{
+    background-image: url("monkey.jpg");
+}
+#div0{
+    background-position: top right;
+}
+#div1{
+    background-position: center;
+}
+#div2{
+    background-position: bottom right;
+}
