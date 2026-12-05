@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#parent{
+    display: flex;
+    flex-wrap: wrap;
+    width: 480px;
+    gap: 20px;
+    padding: 40px;
+    background-color: skyblue;
+  
+    
+}
+.children{
+    width: 120px;
+    height: 160px;
+    background-color: gold;
+    border: 2px solid black;
+    font-size: 24px;
+    text-align: center;
+    
+
+}

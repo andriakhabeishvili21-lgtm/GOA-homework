@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color:  hsl(30, 38%, 92%);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+#box{
+    background-color: white;
+    height: 420px;
+    width: 560px;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+#text{
+    flex-direction: row;
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    height: 420px;
+     padding: 20px;
+     gap: 15px;
+}
+#pic{
+    width: 50%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+#t1{
+    color: gray;
+    font-weight: 600;
+    
+}
+
+#t2{
+    color: hsl(212, 21%, 14%);
+    font-weight: 700;
+
+}
+#t3{
+    color:  hsl(228, 12%, 48%);
+    
+
+}
+#price{
+    color: hsl(158, 36%, 37%);
+    font-size: 30px;
+    font-weight: 600;
+}
+#click{
+    background-color: hsl(158, 36%, 37%);
+    width: 200px;
+    height: 40px;
+    border-radius: 20px;
+    color: white;
+}
