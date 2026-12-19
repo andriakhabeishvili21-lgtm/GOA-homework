@@ -1,0 +1,147 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+  color: wheat;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.topbar {
+    background-color: #231a18;
+    border-bottom: 4px solid #f5c94f;
+    padding: 25px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    background-color: #d12c35;
+    color: white;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    padding: 3px 18px;
+    border-radius: 10px;
+}
+
+.topbar a {
+    color: white;
+    text-decoration: none;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 5px 10px;
+}
+
+/* the red round button for the page you are on */
+.topbar a.home {
+    background-color: #d12c35;
+    font-weight: 700;
+    border-radius: 30px;
+}
+.header {
+  text-align: center;
+  padding: 40px 20px 30px;
+}
+
+.header h1 {
+  color: plum;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: grey;
+  font-size: 0.95rem;
+}
+
+
+.container {
+  max-width: 860px;
+  margin: 0 auto 50px;
+  padding: 0 20px;
+  display: grid;
+  gap: 24px;
+  width: 100%;
+}
+
+
+.card {
+  background-color: black;
+  border: 1px solid brown;
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.restaurant-item {
+  margin-bottom: 20px;
+}
+
+.restaurant-item h3 {
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.restaurant-item p,
+.hours p {
+  color: grey;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.hours {
+  margin-top: 30px;
+}
+
+.hours h2 {
+  margin-bottom: 15px;
+}
+
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: wheat;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 500px;
+  background-color: black;}
+
+  .footer {
+  background-color: #d12c35;
+  padding: 30px 20px;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  color: white;
+}
